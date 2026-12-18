@@ -1,13 +1,14 @@
 {
-    "name": "ibexa/standard-design",
+    "name": "se7enxweb/standard-design",
     "description": "Ibexa Standard Design Bundle",
     "type": "ibexa-bundle",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-standard-design": "*"
+        "ezsystems/ezplatform-standard-design": "*",
+        "ibexa/standard-design": "*"
     },
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ibexa/core": "~6.0.x-dev",
         "ibexa/design-engine": "~6.0.x-dev",
         "symfony/http-kernel": "^8.1"
