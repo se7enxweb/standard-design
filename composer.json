@@ -5,7 +5,7 @@
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
         "ezsystems/ezplatform-standard-design": "*",
-        "ibexa/standard-design": "*"
+        "ibexa/standard-design": "^6.0"
     },
     "require": {
         "php": ">=8.4",
