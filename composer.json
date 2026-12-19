@@ -2,7 +2,7 @@
     "name": "ibexa/standard-design",
     "description": "Ibexa Standard Design Bundle",
     "type": "ibexa-bundle",
-    "license": "GPL-2.0-only",
+    "license": "(GPL-2.0-only or proprietary)",
     "replace": {
         "ezsystems/ezplatform-standard-design": "*"
     },
@@ -10,10 +10,11 @@
         "php": " >=8.3",
         "ibexa/core": "~5.0.x-dev",
         "ibexa/design-engine": "~5.0.x-dev",
-        "symfony/http-kernel": "^7.3"
+        "symfony/http-kernel": "^7.4"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.0.0",
+        "ibexa/code-style": "~2.3.1",
+        "ibexa/doctrine-migrations": "~5.0.x-dev",
         "ibexa/doctrine-schema": "~5.0.x-dev",
         "ibexa/rector": "~5.0.x-dev",
         "matthiasnoback/symfony-dependency-injection-test": "^5.0",
