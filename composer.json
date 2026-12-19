@@ -1,24 +1,25 @@
 {
-    "name": "ibexa/standard-design",
+    "name": "se7enxweb/standard-design",
     "description": "Ibexa Standard Design Bundle",
     "type": "ibexa-bundle",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-standard-design": "*"
+        "ezsystems/ezplatform-standard-design": "*",
+        "ibexa/standard-design": "self.version"
     },
     "require": {
-        "php": " >=8.3",
-        "ibexa/core": "~5.0.x-dev",
-        "ibexa/design-engine": "~5.0.x-dev",
-        "symfony/http-kernel": "^7.4"
+        "php": ">=8.3 <8.8",
+        "se7enxweb/design-engine": "^5.0.11.1",
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/synergy": "~7.4.28"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~5.0.x-dev",
-        "ibexa/doctrine-schema": "~5.0.x-dev",
-        "ibexa/rector": "~5.0.x-dev",
         "matthiasnoback/symfony-dependency-injection-test": "^5.0",
-        "phpunit/phpunit": "^9.6"
+        "phpunit/phpunit": "^9.6",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-migrations": "^5.0.11.1",
+        "se7enxweb/doctrine-schema": "^5.0.11.1",
+        "se7enxweb/rector": "^5.0.11.1"
     },
     "autoload": {
         "psr-4": {
