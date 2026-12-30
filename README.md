@@ -8,6 +8,8 @@ This package contains the standard [Ibexa DXP](https://ibexa.co) design and them
 
 ## COPYRIGHT
 
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
 Copyright (C) 1999-2025 Ibexa AS (formerly eZ Systems AS). All rights reserved.
 
 ## LICENSE
